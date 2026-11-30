@@ -4,9 +4,10 @@
 
 gen                                                              G. Deen
 Internet-Draft                                      Comcast-NBCUniversal
-Updates: 5378, 8714, 8721 (if approved)                  15 October 2026
+Updates: 5378, 8714, 8721, 8729, 9280 (if               30 November 2026
+         approved)                                                      
 Intended status: Best Current Practice                                  
-Expires: 18 April 2027
+Expires: 3 June 2027
 
 
      Update to Recognize the IETF IPMC as the IETF Trust Successor
@@ -53,7 +54,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 18 April 2027.
+   This Internet-Draft will expire on 3 June 2027.
 
 Copyright Notice
 
